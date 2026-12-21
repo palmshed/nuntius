@@ -12,7 +12,7 @@ Gem::Specification.new do |spec|
   spec.files = Dir['lib/**/*', 'LICENSE', 'README.md']
   spec.require_paths = ['lib']
 
-  spec.add_dependency 'httparty', '>= 0.21', '< 0.25'
+  spec.add_dependency 'httparty', '>= 0.21', '< 0.26'
   spec.add_dependency 'logger'
   spec.add_dependency 'dotenv', '~> 3.2'
   spec.add_dependency 'base64'
